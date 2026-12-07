@@ -68,7 +68,7 @@ test = [
     "pytest==9.2.0",
     "pytest-mock==3.17.0",
     "coverage[toml]==7.18.0",
-    "diff-cover==11.0.5",
+    "diff-cover==12.0.0",
     "pytest-cov==7.1.0",
     "pytest-randomly==5.1.0",
 ]
